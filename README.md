@@ -21,7 +21,7 @@
 ---
 
 ## 📫 Connect With Me
-- 📧 Email: krishasangani12.com
+- 📧 Email: krishasangani12@gmail.com
   
 ---
 
